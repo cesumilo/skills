@@ -93,4 +93,4 @@ End the session when every top-level decision is resolved and the glossary and A
 
 ## Integration
 
-When a design question depends on a concept the user does not understand, hand off to the `learn` skill and resume with a sharper decision.
+When the seed direction has not yet been validated with peers, start with `seed-interview` to produce an "At a glance" summary and gather early feedback before walking the full decision tree here. When a design question depends on a concept the user does not understand, hand off to the `learn` skill and resume with a sharper decision.

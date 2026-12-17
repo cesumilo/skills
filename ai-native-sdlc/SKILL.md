@@ -119,4 +119,4 @@ See [references/worked-example.md](references/worked-example.md) for one reposit
 
 ## Integration
 
-Use the `simple-english` skill for the intent, the spec, and the plan. Use the `design-interview` skill to resolve the decisions in the spec. Use the `premortem-this` skill to stress-test the spec before implementation. Use the `learn` skill when a decision depends on a concept the user does not know.
+Use the `simple-english` skill for the intent, the spec, and the plan. Use the `seed-interview` skill to shape the initial idea and gather early feedback on the direction before writing a full spec. Use the `design-interview` skill to resolve the detailed decisions in the spec. Use the `premortem-this` skill to stress-test the spec before implementation. Use the `learn` skill when a decision depends on a concept the user does not know.

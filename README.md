@@ -20,6 +20,7 @@ Works with OpenCode, Claude Code, Cursor, GitHub Copilot, Codex, and
 | Skill | What it does | When to use |
 | --- | --- | --- |
 | [learn](learn/SKILL.md) | Socratic ladder for any topic; never gives the answer or a copyable example. | "help me learn X", "explain Y", "I'm trying to understand Z" |
+| [seed-interview](seed-interview/SKILL.md) | Shapes the seed of an idea in 4 happy-path questions, challenges the frame, and outputs an "At a glance" pitch for early feedback. | "seed this idea", "seed interview", "at a glance", before writing an RFC |
 | [design-interview](design-interview/SKILL.md) | Walks the design tree one decision at a time, keeps `GLOSSARY.md` current, records hard trade-offs as ADRs. | "interview me", "let's design", reviewing a plan |
 | [premortem-this](premortem-this/SKILL.md) | Assumes the plan already failed and works backward; separates known facts from assumptions and speculation. | before a launch, a major decision, or after a design interview |
 | [ai-native-sdlc](ai-native-sdlc/SKILL.md) | Intent, spec, plan, code and tests, pull request. Each stage commits; each phase ships as a stacked PR. | feature work, refactors, bug fixes |
@@ -27,11 +28,9 @@ Works with OpenCode, Claude Code, Cursor, GitHub Copilot, Codex, and
 
 ## How they compose
 
-`learn` → `design-interview` → `premortem-this` → `ai-native-sdlc`
+`learn` → `seed-interview` → `design-interview` → `premortem-this` → `ai-native-sdlc`
 
-The interview clarifies the decisions, the premortem stress-tests the spec, and
-the SDLC ships it. `human-readable-code` applies during the code stage.
-`learn` supports any step that needs a concept explained.
+The seed interview shapes the "At a glance" direction for early peer feedback, the design interview resolves the detailed decisions, the premortem stress-tests the spec, and the SDLC ships it. `human-readable-code` applies during the code stage. `learn` supports any step that needs a concept explained.
 
 ## Manage
 
